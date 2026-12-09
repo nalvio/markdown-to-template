@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# Coursework: kept out of the public repository.
+assignment/

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markdown to Template</title>
+    <link rel="stylesheet" href="/src/app/style.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <h1>Markdown to Template</h1>
+      <span id="status" class="status" role="status"></span>
+      <label>
+        Template
+        <select id="template"></select>
+      </label>
+      <label>
+        Format
+        <select id="format"></select>
+      </label>
+      <button id="reset" type="button" class="secondary">Load sample</button>
+      <button id="download" type="button">Download</button>
+    </header>
+    <main>
+      <div id="editor"></div>
+      <iframe id="preview" title="Preview"></iframe>
+    </main>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>
